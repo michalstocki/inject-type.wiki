@@ -71,5 +71,5 @@ class Notifier {
   }
 }
 
-var notifier:Notifier = inject(Notifier);
+var notifier:Notifier = typeInject.resolve(Notifier);
 ```
