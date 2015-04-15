@@ -22,7 +22,7 @@ class ConsoleLogger {
 }
 ```
 
-### global `incject` method (concept from Readme)
+### global `inject` method (concept from Readme)
 
 ```typescript
 class Notifier {
